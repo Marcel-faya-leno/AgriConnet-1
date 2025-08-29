@@ -1,0 +1,16 @@
+{
+  "name": "AgriConnect",
+  "short_name": "AgriConnect",
+  "description": "Plateforme agricole intelligente avec IA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
